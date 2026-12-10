@@ -76,13 +76,6 @@ function renderResult(data, mode, panel) {
   panel.append(title);
   const grid = document.createElement('div');
   grid.className = 'result-grid';
-  const cover = mediaUrl(data.cover || data.origin_cover);
-  if (cover) {
-    const image = document.createElement('img');
-    image.src = cover;
-    image.alt = 'TikTok post preview';
-    grid.append(image);
-  }
   const options = document.createElement('div');
   options.className = 'result-options';
   const files = [];
